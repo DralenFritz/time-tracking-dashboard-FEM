@@ -1,0 +1,374 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 1.125rem; /* 18px */
+    background-color: #0f1424;
+}
+
+header {
+    padding: 0 1.5rem;  
+    margin-top: 5rem;
+}
+
+.user-dashboard {
+    background-color: #1c1f4a; 
+    border-radius: 1rem;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    border: 1px solid #5847eb;
+    background-color: #5847eb;
+    border-radius: 1rem;
+}
+
+.profile img {
+    width: 4rem;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+}
+
+.user h3 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.user h2 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.4rem;
+}
+
+.timeframes {
+    display: flex;
+    justify-content: space-around;
+}
+
+.timeframes button {
+    border: none;
+    background-color: transparent;
+    color: rgba(189, 193, 255, 0.6);
+    font-family: "Rubik", sans-serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    margin: 1.2rem 0;
+}
+
+.timeframes button.active {
+    color: #ffffff;
+}
+
+.timeframes button.inactive {
+    color: rgba(189, 193, 255, 0.6);
+}
+
+.timeframes button:hover {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    padding: 0 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.work-background:hover {
+    cursor: pointer;
+}
+
+.work-background {
+    width: 100%;
+    height: 100%;
+    background-color: #ff8b64;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+.work-background img, .play-background img, .study-background img, .exercise-background img, .social-background img, .self-care-background img {
+    position: absolute;
+    top: -10px;
+    right: 15px;
+    width: 70px;
+    z-index: -1;
+}
+
+.work, .play, .study, .exercise, .social, .self-care {
+    position: relative;
+    background-color: #1c1f4a;
+    border-radius: 1rem;
+    padding: 1rem;
+    color: #ffffff;
+    font-family: "Rubik", sans-serif;
+    z-index: 1;
+    transition: background-color 0.25s ease;
+}
+
+.work:hover:not(:has(.work-top img:hover)), .play:hover:not(:has(.play-top img:hover)), .study:hover:not(:has(.study-top img:hover)), .exercise:hover:not(:has(.exercise-top img:hover)), .social:hover:not(:has(.social-top img:hover)), .self-care:hover:not(:has(.self-care-top img:hover)) {
+    cursor: pointer;
+    background-color: #313886;
+}
+
+.work-top, .play-top, .study-top, .exercise-top, .social-top, .self-care-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.work-top img, .play-top img, .study-top img, .exercise-top img, .social-top img, .self-care-top img {
+    position: static;
+    width: 20px;
+    opacity: 0.8;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.work-top img:hover, .play-top img:hover, .study-top img:hover, .exercise-top img:hover, .social-top img:hover, .self-care-top img:hover {
+    opacity: 1;
+}
+
+.work h2, .play h2, .study h2, .exercise h2, .social h2, .self-care h2 {
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+.work h1, .play h1, .study h1, .exercise h1, .social h1, .self-care h1 {
+    font-weight: 300;
+    font-size: 1.7rem;
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+}
+
+.work h3, .play h3, .study h3, .exercise h3, .social h3, .self-care h3 {
+    font-weight: 300;
+    font-size: 0.8rem;
+    color: rgba(189, 193, 255, 0.8);
+    padding-bottom: 0.5rem;
+}
+
+.play-background {
+    background-color: #56c2e6;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+.study-background {
+    background-color: #ff5c7c;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+.exercise-background {
+    background-color: #4acf81;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+.social-background {
+    background-color: #7536d3;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+.self-care-background {
+    background-color: #f1c65b;
+    padding-top: 2rem;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-bottom: 1.5rem;
+}
+
+
+
+@media screen and (min-width: 38.5rem) {    /* 616px */
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        display: flex;
+        gap: 1.5rem;
+        max-width: 930px;
+        margin: 0 auto;
+        align-items: stretch;
+    }
+
+    header {
+        display: flex;
+        max-width: 13rem;
+        flex-basis: 17rem;
+        padding: 0;
+        margin: 0;
+        align-self: stretch;
+    }
+
+    .profile {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+        padding: 1.3rem;
+    }
+    
+    .user h3 {
+        font-size: 0.8rem;
+    }
+
+    .user h2 {
+        font-size: 1.8rem;
+        margin-bottom: 3.5rem;
+    }
+
+    .timeframes {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .timeframes button {
+        font-size: 0.9rem;
+        margin: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .areas {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        gap: 1.5rem;
+    }
+
+    .work-background, .play-background, .study-background, .exercise-background, .social-background, .self-care-background {
+        display: flex;
+        flex-basis: 13.5rem;
+        margin: 0;
+        padding-top: 2.2rem;
+        border-radius: 0.6rem;
+    }
+
+    .work, .play, .study, .exercise, .social, .self-care {
+        width: 100%;
+        border-radius: 0.5rem;
+        padding: 1.5rem 1rem;
+    }
+
+    .work-background img, .play-background img, .study-background img, .exercise-background img, .social-background img, .self-care-background img {
+        width: 55px;
+        top: -4px;
+        right: 10px;
+    }
+
+    .work-top, .play-top, .study-top, .exercise-top, .social-top, .self-care-top {
+        margin-bottom: 1rem;
+    }
+
+    .work-top img, .play-top img, .study-top img, .exercise-top img, .social-top img, .self-care-top img {
+        position: static;
+        width: 40px;
+        opacity: 0.8;
+        cursor: pointer;
+        z-index: 5;
+        padding: 0.7rem;
+    }
+
+    .time {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .work h2, .play h2, .study h2, .exercise h2, .social h2, .self-care h2 {
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+    
+    .work h1, .play h1, .study h1, .exercise h1, .social h1, .self-care h1 {
+        font-weight: 300;
+        font-size: 2.4rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .work h3, .play h3, .study h3, .exercise h3, .social h3, .self-care h3 {
+        font-weight: 300;
+        font-size: 0.7rem;
+        padding-bottom: 0;
+    }
+}
+
+@media screen and (min-width:38.5rem) and (max-width: 57.8125rem){   /* 830px */
+
+    .container {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 0 0.3rem;
+    }
+
+    .areas {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        gap: 1.5rem;
+    }
+
+    .work-background, .play-background, .study-background, .exercise-background, .social-background, .self-care-background {
+        display: flex;
+        flex-basis: 47%;
+        margin: 0;
+        padding-top: 2.2rem;
+        border-radius: 0.6rem;
+    }
+}
